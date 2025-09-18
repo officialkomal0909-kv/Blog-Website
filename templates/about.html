@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+{% block title%}About{% endblock %}
+{% block content %}
+<section id="aboutpage">
+    <!-- Hero Section -->
+    <section class="about-hero d-flex pt-5 align-items-center justify-content-center text-center">
+        <div class="hero-text">
+            <h1>About Us</h1>
+            <p>Who We Are & What We Stand For</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 animate-left">
+                <h2>Explore ideas</h2>
+                <p>
+                    "MyBlog is a space where ideas come alive. From lifestyle tips and tech<br> insights to stories that 
+                    inspire, we bring together creativity and knowledge<br> to spark meaningful connections. Join us on this 
+                    journey of learning, sharing, and growing together."
+                </p>
+            </div>
+            <div class="col-md-6 animate-right">
+                <img src="https://www.nebraskacityutilities.com/wp-content/uploads/2017/06/about-us-stripe.jpg"
+                    class="img-fluid rounded shadow" alt="Our Story">
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="bg-light py-5 text-center">
+        <div class="container">
+            <h2 class="mb-4">What We stands for</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card mission-card h-100 p-4">
+                        <h4>🌟 Our Drive & Dream</h4>
+                        <p>Drive & Dream is about the power of combining determination with vision. Drive represents passion, effort, 
+                            and the unstoppable energy that keeps us moving forward, while Dream represents the goals, 
+                            ambitions, and hopes that inspire us to aim higher.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card mission-card h-100 p-4">
+                        <h4>🚀 Our Guiding Light</h4>
+                        <p>Our Guiding Light symbolizes the values, principles, and inspirations <br>that lead us through the journey of life.
+                        Just as light removes darkness and shows the way, a guiding light gives us clarity,
+                        hope, and direction even in difficult times.
+                            </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="container py-5 text-center">
+        <h2 class="mb-4">Meet Our Team</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="team-card p-4 shadow">
+                    <img src="../static/img/pic.jpg" alt="Team Member"
+                        class="rounded-circle mb-3">
+                    <h5>Komal umarvashy</h5>
+                    <p>Founder & Author</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="team-card p-4 shadow">
+                    <img src="../static/img/a.jpg" alt="Team Member"
+                        class="rounded-circle mb-3">
+                    <h5>Ankita tiwari</h5>
+                    <p>Content Creator</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="team-card p-4 shadow">
+                    <img src="../static/img/ni.jpg" alt="Team Member"
+                        class="rounded-circle mb-3">
+                    <h5>Neelam</h5>
+                    <p>Designer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section text-center py-5">
+        <h2>Keep in Touch</h2>
+        <p>Join our Community and Stay Informed</p>
+        <a href="contact.html" class="btn btn-info btn-lg">Contact Us</a>
+    </section>
+</section>
+{% endblock %}
+
+

@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block title%}Contact{% endblock %}
+{% block content %}
+<section id="contactpage">
+    <section class="contact-section container py-5">
+
+        <h1 class="mb-4 text-center fw-bold text-info">Contact Us</h1>
+
+        <div class="row">
+            <!-- Contact Form -->
+            <div class="col-lg-6 mb-4">
+                <form class="shadow p-4 rounded contact-form">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Your Name">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="Your Email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" class="form-control" id="subject" placeholder="Subject">
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="5"
+                            placeholder="Write your message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-info w-100">Send Message</button>
+                </form>
+            </div>         
+</section>
+{% endblock %}
